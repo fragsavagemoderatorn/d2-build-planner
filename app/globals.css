@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #0b0d0a;
+  background-image:
+    linear-gradient(180deg, rgba(255, 106, 19, 0.05), transparent 40%),
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 3px);
+  color: #e7e0c9;
+  font-family: "Rajdhani", sans-serif;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", monospace;
+}
+
+.panel {
+  background: #12140f;
+  border: 1px solid #252921;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%);
+}
+
+.badge-core { color: #e7e0c9; border-color: #454b3c; }
+.badge-red { color: #e0483e; border-color: #5c2620; }
+.badge-blue { color: #3ea1e0; border-color: #1f4a63; }
+
+::selection {
+  background: #ff6a13;
+  color: #0b0d0a;
+}
+
+*:focus-visible {
+  outline: 2px solid #ff6a13;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
